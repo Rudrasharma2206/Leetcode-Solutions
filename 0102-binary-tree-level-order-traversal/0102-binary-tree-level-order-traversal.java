@@ -1,8 +1,3 @@
-import java.util.List;
-import java.util.ArrayList;
-import java.util.Queue;
-import java.util.LinkedList;
-
 /**
  * Definition for a binary tree node.
  * public class TreeNode {
@@ -20,32 +15,23 @@ import java.util.LinkedList;
  */
 class Solution {
     public List<List<Integer>> levelOrder(TreeNode root) {
-        List<List<Integer>> res = new ArrayList<>();
-        if (root == null) {
-            return res;
-        }
-        
-        Queue<TreeNode> queue = new LinkedList<>();
-        queue.offer(root);
-        
-        while (!queue.isEmpty()) {
-            int levelSize = queue.size();
-            List<Integer> currentLevel = new ArrayList<>();
-            
-            for (int i = 0; i < levelSize; i++) {
-                TreeNode node = queue.poll();
-                currentLevel.add(node.val);
-                
-                if (node.left != null) {
-                    queue.offer(node.left);
-                }
-                if (node.right != null) {
-                    queue.offer(node.right);
-                }
+        List<List<Integer>> list=new ArrayList<>();
+        Queue<TreeNode> q=new LinkedList<>();
+        if(root==null) return list;
+        q.offer(root);
+        while(!q.isEmpty()){
+            int levelSize=q.size();
+
+            List<Integer> num=new ArrayList<>();
+            for(int i=0;i<levelSize;i++){
+                if(q.peek().left!=null) q.offer(q.peek().left);
+                if(q.peek().right!=null) q.offer(q.peek().right);
+                num.add(q.poll().val);
             }
-            res.add(currentLevel);
+            list.add(num);
+            
+
         }
-        
-        return res;
+        return list;
     }
 }
