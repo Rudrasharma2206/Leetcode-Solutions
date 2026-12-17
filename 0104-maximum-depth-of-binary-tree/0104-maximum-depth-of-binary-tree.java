@@ -15,19 +15,9 @@
  */
 class Solution {
     public int maxDepth(TreeNode root) {
-          int max=0;
-          if(root==null) return 0;
-          Queue<TreeNode> q=new LinkedList<>();
-          q.offer(root);
-          while(!q.isEmpty()){
-            int n=q.size();
-            for(int i=0;i<n;i++){
-                if(q.peek().left!=null) q.offer(q.peek().left);
-                if(q.peek().right!=null) q.offer(q.peek().right);
-                q.poll();
-            }
-            max++;
-          }
-          return max;
+        if (root==null) return 0;
+        int lh=maxDepth(root.left);
+        int rh=maxDepth(root.right);
+        return 1+Math.max(lh,rh);
     }
 }
