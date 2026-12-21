@@ -25,6 +25,7 @@
 | [1796-second-largest-digit-in-a-string](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/2011-final-value-of-variable-after-performing-operations) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Two Pointers
 |  |
 | ------- |
@@ -231,6 +232,7 @@
 | [0509-fibonacci-number](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [0746-min-cost-climbing-stairs](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0746-min-cost-climbing-stairs) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Divide and Conquer
 |  |
