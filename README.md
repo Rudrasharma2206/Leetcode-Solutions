@@ -322,6 +322,7 @@
 | [0070-climbing-stairs](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0523-continuous-subarray-sum) |
 | [1922-count-good-numbers](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1922-count-good-numbers) |
@@ -521,4 +522,8 @@
 | [0701-insert-into-a-binary-search-tree](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0938-range-sum-of-bst](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0938-range-sum-of-bst) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
