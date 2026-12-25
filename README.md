@@ -282,6 +282,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
 | [0543-diameter-of-binary-tree](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0543-diameter-of-binary-tree) |
+| [0672-bulb-switcher-ii](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [0938-range-sum-of-bst](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0938-range-sum-of-bst) |
 ## Breadth-First Search
 |  |
@@ -292,6 +293,7 @@
 | [0104-maximum-depth-of-binary-tree](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0322-coin-change](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0322-coin-change) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
+| [0672-bulb-switcher-ii](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## Matrix
 |  |
 | ------- |
@@ -336,6 +338,7 @@
 | [0319-bulb-switcher](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0509-fibonacci-number) |
 | [0523-continuous-subarray-sum](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0523-continuous-subarray-sum) |
+| [0672-bulb-switcher-ii](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 | [1922-count-good-numbers](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1922-count-good-numbers) |
 ## Recursion
 |  |
@@ -522,6 +525,7 @@
 |  |
 | ------- |
 | [0268-missing-number](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0268-missing-number) |
+| [0672-bulb-switcher-ii](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0672-bulb-switcher-ii) |
 ## DP on Trees
 |  |
 | ------- |
