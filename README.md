@@ -104,6 +104,7 @@
 | [0455-assign-cookies](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [1331-rank-transform-of-an-array](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1331-rank-transform-of-an-array) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Heap (Priority Queue)
@@ -113,6 +114,7 @@
 | [0347-top-k-frequent-elements](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0703-kth-largest-element-in-a-stream) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1488-avoid-flood-in-the-city](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1488-avoid-flood-in-the-city) |
 ## Bucket Sort
 |  |
@@ -188,6 +190,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1008-construct-binary-search-tree-from-preorder-traversal) |
 | [1331-rank-transform-of-an-array](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1331-rank-transform-of-an-array) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
 | [1488-avoid-flood-in-the-city](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1488-avoid-flood-in-the-city) |
@@ -215,6 +218,7 @@
 | [0704-binary-search](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0704-binary-search) |
 | [0718-maximum-length-of-repeated-subarray](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0718-maximum-length-of-repeated-subarray) |
 | [1004-max-consecutive-ones-iii](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [1488-avoid-flood-in-the-city](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1488-avoid-flood-in-the-city) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 ## Union-Find
@@ -303,6 +307,7 @@
 | [0073-set-matrix-zeroes](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0221-maximal-square](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0221-maximal-square) |
 | [0417-pacific-atlantic-water-flow](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0417-pacific-atlantic-water-flow) |
+| [1337-the-k-weakest-rows-in-a-matrix](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 ## Linked List
 |  |
 | ------- |
