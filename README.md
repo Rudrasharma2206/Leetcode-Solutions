@@ -206,6 +206,7 @@
 | [2461-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/2461-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [3186-maximum-total-damage-with-spell-casting](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/3186-maximum-total-damage-with-spell-casting) |
 | [3842-toggle-light-bulbs](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Trie
 |  |
 | ------- |
@@ -397,6 +398,7 @@
 | [1004-max-consecutive-ones-iii](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1004-max-consecutive-ones-iii) |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1423-maximum-points-you-can-obtain-from-cards) |
 | [1480-running-sum-of-1d-array](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1480-running-sum-of-1d-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Quicksort
 |  |
 | ------- |
