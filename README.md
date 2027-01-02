@@ -578,4 +578,8 @@
 |  |
 | ------- |
 | [0973-k-closest-points-to-origin](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/0973-k-closest-points-to-origin) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Rudrasharma2206/Leetcode-Solutions/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
